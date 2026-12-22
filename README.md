@@ -31,7 +31,7 @@ This project registers customers through the terminal. Every input (name, phone,
 ## 📁 Project Structure
 
 ```text
-oop_regex/
+python-oop-regex-customer-registration/
 ├── customer.py     # Customer class: input, validation, display
 ├── customers.py    # Entry point: registers two customers
 ├── .gitignore
@@ -45,8 +45,8 @@ oop_regex/
 **Requirements:** Python 3.x
 
 ```bash
-git clone https://github.com/Mahdishahsavany/oop_regex.git
-cd oop_regex
+git clone https://github.com/Mahdishahsavany/python-oop-regex-customer-registration.git           
+cd python-oop-regex-customer-registration
 python customers.py
 ```
 
